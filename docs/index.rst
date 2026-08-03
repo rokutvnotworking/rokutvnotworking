@@ -1,13 +1,13 @@
-Roku TV Not Working
+How to fix Roku TV Not Working?
 ===================
 
 Roku TV provides access to various streaming services, live channels, and entertainment content. However, users may sometimes experience issues such as Roku TV not turning on, not connecting to the internet, freezing, or apps not working properly.
 
-.. image:: https://img.shields.io/badge/Login%20Now-blue?style=for-the-badge&logo=sign-in-alt&logoColor=white
+.. image:: https://img.shields.io/badge/Get%20Support-blue?style=for-the-badge&logo=sign-in-alt&logoColor=white
    :width: 200px
    :align: center
-   :target: https://aclogportal.net/
-   :alt: Login Now Button
+   :target: https://tek.chat/
+   :alt: Get Support Button
 
 This guide explains common Roku TV problems and troubleshooting steps to help restore normal functionality.
 
